@@ -1,11 +1,12 @@
-@import "pyro";
-@import "hippe-achtergrond";
+@use "pyro";
+@use "hippe-achtergrond";
 
 html,
 body {
   margin: 0;
   padding: 0;
-  font-family: Bahnschrift, "DIN Alternate", "Franklin Gothic Medium",
+  font-family:
+    Bahnschrift, "DIN Alternate", "Franklin Gothic Medium",
     "Nimbus Sans Narrow", sans-serif-condensed, sans-serif;
 }
 
